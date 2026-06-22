@@ -1,7 +1,7 @@
 # Spotify-Clone-Demo
 🎵Spotify Clone is a personal educational project built to practice Web Development, and UI/UX design. This project is inspired by the Spotify interface but is not connected to Spotify Technology S.A. All trademarks, logos, and brand assets belong to their respective owners. This repository is intended solely for learning purposes.
 
-🚀 **Unlike online music streaming platforms, this application works completely offline. Simply add your downloaded songs to the Songs folder and enjoy seamless music playback anytime, anywhere.*
+🚀 Unlike online music streaming platforms, this application works completely offline. Simply add your downloaded songs to the Songs folder and enjoy seamless music playback anytime, anywhere.
 
 🎧 Music Search
 📂 Browse Albums
