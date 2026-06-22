@@ -47,7 +47,9 @@ Songs/
 
 Simply open:
 
+```text
 index.html
+```
 
 in your browser.
 
