@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang='en'>
+
+<head>
+    <meta charset='UTF-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+    <title>Spotify - Web Player : Music For Everyone</title>
+</head>
+
+<body>
+    <div class="container flex bg-black">
+        <div class="left">
+            <div class="close">
+                <img width="25px" class="invert" src="cross.svg" alt="Close">
+            </div>
+            <div id = "homeBtn" class="home bg-grey rounded m-1 p-1">
+                <div class="logo"><img width="45px" height="45px" src="converted_icon.svg" alt=""></div>
+
+                <ul>
+                    <li>
+                        <img class="invert" width="70px" src="home.svg" alt="home">Home
+
+                    <li style="display: flex; align-items: center; padding: 12px;">
+                        <img class="invert" src="search.svg" alt="search"
+                            style="width: 24px; height: 24px; margin-right: 12px;">
+                        <input type="text" id="searchInput" placeholder="Search songs..."
+                            style="flex: 1; background: transparent; border: none; color: white; font-size: 16px; outline: none;" />
+                    </li>
+
+
+                </ul>
+            </div>
+            <div class="library bg-grey rounded m-1 p-1">
+                <div class="heading">
+                    <img class="invert" src="playlist.svg" alt="">
+                    <h2>
+                        Your Library
+                    </h2>
+                    
+                </div>
+
+                <div class="songList">
+                    <ul>
+                        <li>
+                            <img class="invert" src="img/music.svg" alt="">
+                            <div class="info">
+                              <div>Sample Song</div>
+                              <div>Sample Artist</div>
+                            </div>
+                            <div class="playnow">
+                              <span>Play Now</span>
+                            </div>
+                            
+                            <button class="download-btn" data-url="/${currfolder}/${song}">⬇</button>
+
+                          </li>
+                          
+
+                    </ul>
+
+                </div>
+
+                <div class="footer">
+
+
+                    <div><a href="https://www.spotify.com/in-en/legal/"><span>Legal</span></a></div>
+                    <div><a href="https://www.spotify.com/in-en/safetyandprivacy/"><span>Safety</span></a></div>
+                    <div><a href="https://www.spotify.com/in-en/legal/privacy-policy/"><span>Privacy Policy</span></a>
+                    </div>
+                    <div><a href="https://www.spotify.com/in-en/legal/cookies-policy/"><span>Cookies</span></a></div>
+                    <div><a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3"><span>About Ads</span></a>
+                    </div>
+                    <div><a href="https://www.spotify.com/in-en/accessibility/"><span>Accessibility</span></a></div>
+
+
+                </div>
+            </div>
+
+
+        </div>
+        <div class="right bg-grey rounded" style="padding-top: 10px;
+        margin-top: 15px;
+        margin-bottom: 15px;">
+            <div class="header">
+                <div class="nav">
+                    <div class="hamburger">
+                        <img class="invert" src="hamburger.svg" alt="Menu">
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button onclick="handleSignup()" class="signupbtn">Sign up</button>
+                    <button onclick="handleLogin()" class="loginbtn">Log in</button>
+
+                </div>
+            </div>
+            <div class="spotifyplaylist">
+                <h1>Spotify Playlists</h1>
+                <div class="cardContainer">
+
+
+
+                    <div data-folder="Bollywood" class="card">
+                        <div class="play">
+                            <svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+
+                                <circle cx="50" cy="50" r="48" fill="#1fdf64" />
+
+                                <polygon points="34,29 75,50 34,71" fill="black" />
+                            </svg>
+                            
+                        </div>
+                        <img src="/Songs/Bollywood/Bollywood.jpeg" alt="Bollywood">
+                        <h2>Bollywood & Chill</h2>
+                        <p>Enjoy The All New Bollywood Songs</p>
+                        
+                    </div>
+
+
+                    <div data-folder="Arijit_Singh" class="card">
+                        <div class="play">
+                            <svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+
+                                <circle cx="50" cy="50" r="48" fill="#1fdf64" />
+
+                                <polygon points="34,29 75,50 34,71" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="/Songs/img/Arjit Singh.jpeg" alt="Arijit_Singh">
+                        <h2>Arijit Singh</h2>
+                        <p>Enjoy The Hits Of Arijit Singh</p>
+                    </div>
+
+                    <div data-folder="Shreya_Ghoshal" class="card">
+                        <div class="play">
+                            <svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+
+                                <circle cx="50" cy="50" r="48" fill="#1fdf64" />
+
+                                <polygon points="34,29 75,50 34,71" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="/Songs/img/Shreya Ghoshal.jpeg" alt="Shreya Ghoshal">
+                        <h2>Shreya Ghoshal</h2>
+                        <p>Enjoy The Hits Of Shreya Ghoshal</p>
+                    </div>
+
+                    <div data-folder="Azaad" class="card">
+                        <div class="play">
+                            <svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+
+                                <circle cx="50" cy="50" r="48" fill="#1fdf64" />
+
+                                <polygon points="34,29 75,50 34,71" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="/Songs/img/Azzad.jpeg" alt="Azzad">
+                        <h2>Azzad</h2>
+                        <p>Keep an eye out for Rasha Thadani's incredible moves... They’re totally groundbreaking</p>
+                    </div>
+
+                    <div data-folder="ShahRukh_Khan" class="card">
+                        <div class="play">
+                            <svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+
+                                <circle cx="50" cy="50" r="48" fill="#1fdf64" />
+
+                                <polygon points="34,29 75,50 34,71" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="/Songs/img/ShahRukh Khan.webp" alt="ShahRukh_Khan">
+                        <h2>ShahRukh Khan</h2>
+                        <p>King Khan's Hits Of All Time</p>
+                    </div>
+
+                    <div data-folder="Kedarnath" class="card">
+                        <div class="play">
+                            <svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+
+                                <circle cx="50" cy="50" r="48" fill="#1fdf64" />
+
+                                <polygon points="34,29 75,50 34,71" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="/Songs/img/Kedarnath.jpeg" alt="Kedarnath">
+                        <h2>Kedarnath</h2>
+                        <p>The Tale Of Worshipness And True Love</p>
+                    </div>
+
+                    <div data-folder="Hansraj_Raghuvanshi" class="card">
+                        <div class="play">
+                            <svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+
+                                <circle cx="50" cy="50" r="48" fill="#1fdf64" />
+
+                                <polygon points="34,29 75,50 34,71" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="/Songs/img/Hansraj Raghuwanshi.jpeg" alt="Hansraj_Raghuvanshi">
+                        <h2>Hansraj Raghuvanshi</h2>
+                        <p>Feel The Peace Om Namah Shivay... </p>
+                    </div>
+
+                    <div data-folder="ShivajiMaharaj" class="card">
+                        <div class="play">
+                            <svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+
+                                <circle cx="50" cy="50" r="48" fill="#1fdf64" />
+
+                                <polygon points="34,29 75,50 34,71" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="/Songs/img/Shivaji Maharaj.jpeg" alt="Shivaji_Maharaj">
+                        <h2>Shivaji Maharaj</h2>
+                        <p>Top Hits Of The Great Leader Of Maratha Empire</p>
+                    </div>
+
+                    <div data-folder="Karan_Aujla" class="card">
+                        <div class="play">
+                            <svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+
+                                <circle cx="50" cy="50" r="48" fill="#1fdf64" />
+
+                                <polygon points="34,29 75,50 34,71" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="/Songs/img/Wavyyy.jpeg" alt="Karan_Aujla">
+                        <h2>Karan Aujla</h2>
+                        <p>Vibe With The Karan Aujla Top Hits</p>
+                    </div>
+
+                    <div data-folder="Kishore_Kumar" class="card">
+                        <div class="play">
+                            <svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+
+                                <circle cx="50" cy="50" r="48" fill="#1fdf64" />
+
+                                <polygon points="34,29 75,50 34,71" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="/Songs/img/Kishore Kumar.jpeg" alt="Kishore_Kumar">
+                        <h2>Kishore Kumar</h2>
+                        <p>Old Is Gold With Kishore Kumar</p>
+                    </div>
+
+                    <div data-folder="Alan_Walker" class="card">
+                        <div class="play">
+                            <svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+
+                                <circle cx="50" cy="50" r="48" fill="#1fdf64" />
+
+                                <polygon points="34,29 75,50 34,71" fill="black" />
+                            </svg>
+
+                        </div>
+                        <img src="/Songs/img/Alan Walker.jpeg" alt="Alan Walker">
+                        <h2>Alan Walker</h2>
+                        <p>Enjoy The Songs By The Legend Of USA</p>
+                    </div>
+
+
+
+                </div>
+            </div>
+            <div class="playbar">
+                <div class="seekbar">
+                    <div class="circle">
+
+                    </div>
+                </div>
+
+
+
+                <div class="songinfo">
+
+                </div>
+                <div class="songbuttons">
+                    <img width="70" id="previous" src="prev.svg" alt="Prev">
+                    <img width="45" id="play" src="play.svg" alt="Play">
+                    <img width="70" id="next" src="next.svg" alt="Next">
+                </div>
+                <div class="timevol">
+                    <div class="songtime">
+
+                    </div>
+                    <div class="volume">
+
+                        <img width="25" class="invert" src="volume.svg" alt="Volume">
+                        <div class="range">
+                            <input type="range" name="volume" id="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+
+
+</body>
+<script>
+
+</script>
+
+</html>

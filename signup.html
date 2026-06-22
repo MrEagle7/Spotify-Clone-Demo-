@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .form-container {
+            margin: 100px auto;
+            width: 300px;
+            background: #1e1e1e;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        input {
+            width: 93%;
+            margin-bottom: 15px;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #1fdf64;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Sign Up</h2>
+        <input type="text" placeholder="Username">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <button onclick="handleSignup()">Sign Up</button>
+
+    </div>
+</body>
+<script>
+    function handleSignup() {
+        // Redirect to main page
+        window.location.href = "index.html";
+    }
+    </script>
+    
+</html>
