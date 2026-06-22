@@ -15,9 +15,15 @@
 🌐 No Internet Connection Required
   
 🛠️ Tech Stack
-HTML5
-CSS3
-JavaScript
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+
+### Backend
+- Python
+- Flask
 
 ⚠️ Songs are not included in this repository due to copyright restrictions.
 
